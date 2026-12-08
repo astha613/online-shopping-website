@@ -1,0 +1,410 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechStore - Online Shopping</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fas fa-cart-shopping"></i>
+            Tech<span>Store</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search products...">
+        </div>
+
+        <button class="login-btn">
+            <i class="fas fa-user"></i> Login
+        </button>
+
+    </header>
+
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="main-container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h3>
+                <i class="fas fa-th-large"></i>
+                Categories
+            </h3>
+
+            <ul>
+                <li class="active">
+                    <i class="fas fa-home"></i> All Products
+                </li>
+
+                <li>
+                    <i class="fas fa-laptop"></i> Laptops
+                </li>
+
+                <li>
+                    <i class="fas fa-mobile-screen"></i> Mobiles
+                </li>
+
+                <li>
+                    <i class="fas fa-headphones"></i> Accessories
+                </li>
+
+                <li>
+                    <i class="fas fa-clock"></i> Smart Watches
+                </li>
+
+                <li>
+                    <i class="fas fa-volume-high"></i> Audio
+                </li>
+
+                <li>
+                    <i class="fas fa-gamepad"></i> Gaming
+                </li>
+
+                <li>
+                    <i class="fas fa-sliders"></i> Others
+                </li>
+            </ul>
+
+        </aside>
+
+
+        <!-- CONTENT -->
+
+        <main class="content">
+
+            <!-- HERO BANNER -->
+
+            <section class="hero">
+
+                <div class="hero-text">
+
+                    <h1>
+                        Upgrade Your
+                        <span>Tech Life</span>
+                    </h1>
+
+                    <p>Smarter. Faster. Better.</p>
+
+                    <button class="shop-btn" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+                        Shop Now <i class="fas fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"
+                    alt="Laptop and technology">
+
+            </section>
+
+
+            <!-- PRODUCTS -->
+
+            <section class="products-grid" id="products">
+
+
+                <!-- PRODUCT 1 -->
+
+                <div class="product-card">
+
+                    <span class="badge">Best Seller</span>
+
+                    <i class="far fa-heart wishlist"></i>
+
+                    <img src="./mackbook.jpg"
+                        alt="MacBook">
+
+                    <h3>MacBook Air M2</h3>
+
+                    <p class="price">
+                        ₹89,999
+                        <span class="old-price">₹1,19,999</span>
+                    </p>
+
+                    <button class="cart-btn">
+                        <i class="fas fa-cart-shopping"></i>
+                        Add to Cart
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+
+                <div class="product-card">
+
+                    <i class="far fa-heart wishlist"></i>
+
+                    <img src="./iphone 16.png"
+                        alt="iPhone">
+
+                    <h3>iPhone 16</h3>
+
+                    <p class="price">₹79,999</p>
+
+                    <button class="buy-btn">
+                        <i class="fas fa-bolt"></i>
+                        Buy Now
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+
+                <div class="product-card">
+
+                    <i class="far fa-heart wishlist"></i>
+
+                    <img src="./headset.avif"
+                        alt="Headphones">
+
+                    <h3>Sony Headphones</h3>
+
+                    <p class="price">₹24,999</p>
+
+                    <button class="cart-btn green-btn">
+                        <i class="fas fa-cart-shopping"></i>
+                        Add to Cart
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 4 -->
+
+                <div class="product-card">
+
+                    <i class="far fa-heart wishlist"></i>
+
+                    <img src="./watches.jpg"
+                        alt="Smart Watch">
+
+                    <h3>Samsung Watch</h3>
+
+                    <p class="price">₹19,999</p>
+
+                    <button class="buy-btn orange-btn">
+                        <i class="fas fa-bolt"></i>
+                        Buy Now
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 5 -->
+
+                <div class="product-card">
+
+                    <i class="far fa-heart wishlist"></i>
+
+                    <img src="./airpods.jpg"
+                        alt="Earbuds">
+
+                    <h3>AirPods Pro</h3>
+
+                    <p class="price">₹24,900</p>
+
+                    <button class="cart-btn pink-btn">
+                        <i class="fas fa-cart-shopping"></i>
+                        Add to Cart
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 6 -->
+
+                <div class="product-card">
+
+                    <i class="far fa-heart wishlist"></i>
+
+                    <img src="./ps5.webp"
+                        alt="Gaming Console">
+
+                    <h3>PS5 Console</h3>
+
+                    <p class="price">₹49,999</p>
+
+                    <button class="cart-btn green-btn">
+                        <i class="fas fa-bolt"></i>
+                        Buy Now
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 7 -->
+
+                <div class="product-card">
+
+                    <i class="far fa-heart wishlist"></i>
+
+                    <img src="./iPad-Air-5.webp"
+                        alt="Tablet">
+
+                    <h3>iPad Air</h3>
+
+                    <p class="price">₹54,999</p>
+
+                    <button class="cart-btn">
+                        <i class="fas fa-cart-shopping"></i>
+                        Add to Cart
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 8 -->
+
+                <div class="product-card">
+
+                    <i class="far fa-heart wishlist"></i>
+
+                    <img src="./mouse.jpg"
+                        alt="Gaming Mouse">
+
+                    <h3>Gaming Mouse</h3>
+
+                    <p class="price">₹2,499</p>
+
+                    <button class="buy-btn">
+                        <i class="fas fa-bolt"></i>
+                        Buy Now
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <!-- ABOUT -->
+
+            <div class="footer-section" id="about">
+
+                <div class="logo">
+                    <i class="fas fa-cart-shopping"></i>
+                    Tech<span>Store</span>
+                </div>
+
+                <p>Your One-Stop Tech Destination!</p>
+
+            </div>
+
+
+            <!-- ABOUT US -->
+
+            <div class="footer-section">
+
+                <h3>About Us</h3>
+
+                <p>
+                    We bring the best technology
+                    at the best prices.
+                </p>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-section">
+
+                <h3>Quick Links</h3>
+
+                <a href="#">Home</a> |
+                <a href="#products">Products</a> |
+                <a href="#about">About</a> |
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div class="footer-section" id="contact">
+
+                <h3>Contact Information</h3>
+
+                <p>
+                    <i class="fas fa-envelope"></i>
+                    support@techstore.com
+                </p>
+
+                <p>
+                    <i class="fas fa-phone"></i>
+                    +91 98765 43210
+                </p>
+
+            </div>
+
+
+            <!-- SOCIAL MEDIA -->
+
+            <div class="footer-section">
+
+                <h3>Follow Us</h3>
+
+                <p>
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-x-twitter"></i>
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 TechStore. All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
